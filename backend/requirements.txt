@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+firebase-admin
+pydantic-settings
+python-dotenv
