@@ -1,0 +1,33 @@
+# ---------- PYTHON / FASTAPI ----------
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ignore Firebase Admin credentials
+backend/serviceAccountKey.json
+
+# ---------- NODE / REACT ----------
+frontend/node_modules/
+frontend/.env
+frontend/dist
+frontend/build
+
+# logs
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
